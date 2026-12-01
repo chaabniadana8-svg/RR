@@ -1,0 +1,4443 @@
+{
+ "matchup": "duel",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "games": [
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 17,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 14,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 16,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 14,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 1
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 20,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 13
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 16,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 5,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 21,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 0,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 0
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 14,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 5,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 15,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 1
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 15,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 10,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 15,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 22,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 10,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 17,
+   "winner_team": null,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "draw",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 11,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "draw",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 22,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 10,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 16,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 11,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 14,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 14,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 10,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 13,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 7,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 15,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 0
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 15,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 5,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 7,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 23,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 20,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 12,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 10,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 0
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "open",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 23,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 20,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 23,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 11,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 18,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 10,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 18,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 7
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 19,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 15,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 11,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 1,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 14,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 1,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 17,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 5,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 22,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 1,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 18,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 10,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 14,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 1,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 17,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 2,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 14,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 12,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 0
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 19,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 1
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 15,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 17,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 0
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 11,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 12
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 13,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 5,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 15,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 1
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 14,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 29,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 18,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 1
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 14,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 15,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 1,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 1
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 13,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 14,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 1,
+      "conveyed": 1
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 14,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "holes",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 15,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 2,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 18,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 4,
+      "damage_taken": 2,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 1,
+      "regens": 1,
+      "bonuses": 6,
+      "jumps": 1,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 13,
+      "damage_taken": 1,
+      "hp_left": 5,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 28,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 12,
+      "damage_taken": 4,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 1,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 10
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 2,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 2,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 14,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 1,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 20,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 3,
+      "damage_taken": 2,
+      "hp_left": 3,
+      "pushed": 12,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 11,
+      "damage_taken": 5,
+      "hp_left": 2,
+      "pushed": 13,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 21,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 14,
+      "damage_taken": 1,
+      "hp_left": 3,
+      "pushed": 11,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 1,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 1,
+      "damage_taken": 1,
+      "hp_left": 5,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 17,
+   "winner_team": null,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "draw",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 1,
+      "conveyed": 7
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "draw",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 4,
+      "damage_taken": 3,
+      "hp_left": 3,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 19,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 10,
+      "damage_taken": 3,
+      "hp_left": 3,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 1
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 5,
+      "damage_taken": 1,
+      "hp_left": 6,
+      "pushed": 8,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 27,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 4,
+      "damage_taken": 3,
+      "hp_left": 6,
+      "pushed": 4,
+      "repairs": 1,
+      "regens": 2,
+      "bonuses": 6,
+      "jumps": 2,
+      "conveyed": 11
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 26,
+      "damage_taken": 1,
+      "hp_left": 5,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 14
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 23,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 14,
+      "damage_taken": 1,
+      "hp_left": 3,
+      "pushed": 10,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 7
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 4,
+      "damage_taken": 2,
+      "hp_left": 6,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 2,
+      "bonuses": 5,
+      "jumps": 2,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 24,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 3,
+      "damage_taken": 3,
+      "hp_left": 4,
+      "pushed": 10,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 1,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 13,
+      "damage_taken": 3,
+      "hp_left": 4,
+      "pushed": 29,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 7
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 23,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 27,
+      "damage_taken": 1,
+      "hp_left": 6,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 1,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 2,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 1,
+      "conveyed": 9
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 20,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 1,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 17,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 1,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 17,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 20,
+      "damage_taken": 3,
+      "hp_left": 3,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 3,
+      "damage_taken": 3,
+      "hp_left": 3,
+      "pushed": 13,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 1,
+      "conveyed": 10
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 19,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 1,
+      "robots_lost": 2,
+      "wall_bumps": 3,
+      "damage_taken": 4,
+      "hp_left": 0,
+      "pushed": 8,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 11,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 25,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 3,
+      "damage_taken": 3,
+      "hp_left": 3,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 5,
+      "damage_taken": 2,
+      "hp_left": 5,
+      "pushed": 7,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 1,
+      "conveyed": 8
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 15,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 0,
+      "damage_taken": 2,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 1,
+      "regens": 1,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 11,
+      "damage_taken": 1,
+      "hp_left": 6,
+      "pushed": 8,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 25,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 13,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 1,
+      "damage_taken": 3,
+      "hp_left": 1,
+      "pushed": 3,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 16,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 4,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 2,
+      "conveyed": 2
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 16,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 7
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 26,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 15,
+      "damage_taken": 2,
+      "hp_left": 5,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 1,
+      "bonuses": 5,
+      "jumps": 2,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 1,
+      "robots_lost": 2,
+      "wall_bumps": 1,
+      "damage_taken": 6,
+      "hp_left": 0,
+      "pushed": 10,
+      "repairs": 0,
+      "regens": 1,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 2
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 18,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 0,
+      "damage_taken": 1,
+      "hp_left": 6,
+      "pushed": 1,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 1,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 9,
+      "damage_taken": 3,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "walls",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 42,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 1,
+      "robots_lost": 2,
+      "wall_bumps": 8,
+      "damage_taken": 5,
+      "hp_left": 0,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 10,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 7,
+      "jumps": 2,
+      "conveyed": 12
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 26,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 11,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 13,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 0,
+   "turns": 28,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 1,
+      "robots_lost": 2,
+      "wall_bumps": 20,
+      "damage_taken": 3,
+      "hp_left": 0,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 8
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 3,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 20,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 0,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 1,
+      "damage_taken": 2,
+      "hp_left": 1,
+      "pushed": 8,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 13,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 1,
+   "turns": 48,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 1,
+      "robots_lost": 2,
+      "wall_bumps": 8,
+      "damage_taken": 4,
+      "hp_left": 0,
+      "pushed": 7,
+      "repairs": 0,
+      "regens": 1,
+      "bonuses": 2,
+      "jumps": 1,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 1,
+      "robots_lost": 1,
+      "wall_bumps": 9,
+      "damage_taken": 3,
+      "hp_left": 3,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 31,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 10,
+      "damage_taken": 1,
+      "hp_left": 6,
+      "pushed": 2,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 11
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 28,
+      "damage_taken": 4,
+      "hp_left": 3,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 1,
+      "bonuses": 3,
+      "jumps": 2,
+      "conveyed": 8
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 2,
+   "turns": 34,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 2,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 10,
+      "damage_taken": 0,
+      "hp_left": 0,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 4
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 2,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 7,
+      "jumps": 1,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 27,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 4,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 8,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 3,
+   "turns": 41,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 2,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 2,
+      "wall_bumps": 11,
+      "damage_taken": 1,
+      "hp_left": 0,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 9
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 5,
+      "damage_taken": 4,
+      "hp_left": 4,
+      "pushed": 4,
+      "repairs": 1,
+      "regens": 1,
+      "bonuses": 6,
+      "jumps": 2,
+      "conveyed": 8
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 48,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 4,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 1,
+      "conveyed": 13
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 1,
+      "robots_lost": 2,
+      "wall_bumps": 10,
+      "damage_taken": 3,
+      "hp_left": 0,
+      "pushed": 9,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 4,
+   "turns": 25,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 10,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 10
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 5,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 2,
+      "conveyed": 8
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 33,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 6,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 22,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 1,
+      "conveyed": 9
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 5,
+   "turns": 27,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 13,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 2,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 1,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 6,
+      "damage_taken": 2,
+      "hp_left": 4,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 23,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 5,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 2,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 6,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 7
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 6,
+   "turns": 40,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 1,
+      "robots_lost": 2,
+      "wall_bumps": 15,
+      "damage_taken": 3,
+      "hp_left": 0,
+      "pushed": 5,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 2,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 3,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 0,
+      "conveyed": 6
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 39,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 6,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 2,
+      "conveyed": 10
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 11,
+      "damage_taken": 2,
+      "hp_left": 2,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 1,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 7,
+   "turns": 28,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 18,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 4,
+      "jumps": 1,
+      "conveyed": 9
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 0,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 11,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 1,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 28,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 4,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 6,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 1,
+      "conveyed": 7
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 3,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 10,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 4,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 7
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 8,
+   "turns": 30,
+   "winner_team": 2,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 12,
+      "damage_taken": 1,
+      "hp_left": 3,
+      "pushed": 2,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 0,
+      "conveyed": 3
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "win",
+     "counts": {
+      "checkpoints": 6,
+      "finished": 2,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 6,
+      "damage_taken": 2,
+      "hp_left": 4,
+      "pushed": 5,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 5,
+      "jumps": 2,
+      "conveyed": 5
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 29,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "ai",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 5,
+      "finished": 1,
+      "falls_hole": 0,
+      "falls_edge": 1,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 6,
+      "damage_taken": 1,
+      "hp_left": 3,
+      "pushed": 4,
+      "repairs": 1,
+      "regens": 0,
+      "bonuses": 6,
+      "jumps": 0,
+      "conveyed": 10
+     }
+    },
+    {
+     "player": "oracle",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 2,
+      "finished": 0,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 5,
+      "damage_taken": 1,
+      "hp_left": 3,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 0,
+      "jumps": 0,
+      "conveyed": 12
+     }
+    }
+   ]
+  },
+  {
+   "terrain": "full",
+   "matchup": "duel",
+   "seed": 9,
+   "turns": 25,
+   "winner_team": 1,
+   "teams": [
+    {
+     "player": "oracle",
+     "team_id": 1,
+     "result": "win",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 1,
+      "falls_hole": 1,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 1,
+      "wall_bumps": 8,
+      "damage_taken": 0,
+      "hp_left": 3,
+      "pushed": 0,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 1,
+      "jumps": 1,
+      "conveyed": 7
+     }
+    },
+    {
+     "player": "ai",
+     "team_id": 2,
+     "result": "loss",
+     "counts": {
+      "checkpoints": 4,
+      "finished": 0,
+      "falls_hole": 0,
+      "falls_edge": 0,
+      "destroyed": 0,
+      "robots_lost": 0,
+      "wall_bumps": 5,
+      "damage_taken": 0,
+      "hp_left": 6,
+      "pushed": 1,
+      "repairs": 0,
+      "regens": 0,
+      "bonuses": 3,
+      "jumps": 0,
+      "conveyed": 7
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "open": {
+   "ai": {
+    "games": 20,
+    "win_rate": 55.0,
+    "draw_rate": 5.0,
+    "loss_rate": 40.0,
+    "turns": 16.35,
+    "checkpoints": 5.15,
+    "finished": 1.25,
+    "falls_hole": 0.0,
+    "falls_edge": 0.25,
+    "destroyed": 0.0,
+    "robots_lost": 0.25,
+    "wall_bumps": 0.0,
+    "damage_taken": 0.0,
+    "hp_left": 5.25,
+    "pushed": 7.3,
+    "repairs": 0.0,
+    "regens": 0.0,
+    "bonuses": 4.7,
+    "jumps": 0.0,
+    "conveyed": 3.85
+   },
+   "oracle": {
+    "games": 20,
+    "win_rate": 40.0,
+    "draw_rate": 5.0,
+    "loss_rate": 55.0,
+    "turns": 16.35,
+    "checkpoints": 3.9,
+    "finished": 0.65,
+    "falls_hole": 0.0,
+    "falls_edge": 0.9,
+    "destroyed": 0.0,
+    "robots_lost": 0.9,
+    "wall_bumps": 0.0,
+    "damage_taken": 0.0,
+    "hp_left": 3.3,
+    "pushed": 8.5,
+    "repairs": 0.0,
+    "regens": 0.0,
+    "bonuses": 1.35,
+    "jumps": 0.0,
+    "conveyed": 3.4
+   }
+  },
+  "holes": {
+   "ai": {
+    "games": 20,
+    "win_rate": 80.0,
+    "draw_rate": 0.0,
+    "loss_rate": 20.0,
+    "turns": 16.45,
+    "checkpoints": 4.4,
+    "finished": 1.1,
+    "falls_hole": 0.45,
+    "falls_edge": 0.35,
+    "destroyed": 0.0,
+    "robots_lost": 0.8,
+    "wall_bumps": 0.0,
+    "damage_taken": 0.0,
+    "hp_left": 3.6,
+    "pushed": 7.95,
+    "repairs": 0.0,
+    "regens": 0.0,
+    "bonuses": 3.45,
+    "jumps": 0.5,
+    "conveyed": 2.8
+   },
+   "oracle": {
+    "games": 20,
+    "win_rate": 20.0,
+    "draw_rate": 0.0,
+    "loss_rate": 80.0,
+    "turns": 16.45,
+    "checkpoints": 3.4,
+    "finished": 0.25,
+    "falls_hole": 0.45,
+    "falls_edge": 0.5,
+    "destroyed": 0.0,
+    "robots_lost": 0.95,
+    "wall_bumps": 0.0,
+    "damage_taken": 0.0,
+    "hp_left": 3.15,
+    "pushed": 7.75,
+    "repairs": 0.0,
+    "regens": 0.0,
+    "bonuses": 1.55,
+    "jumps": 0.05,
+    "conveyed": 3.95
+   }
+  },
+  "walls": {
+   "ai": {
+    "games": 20,
+    "win_rate": 55.0,
+    "draw_rate": 5.0,
+    "loss_rate": 40.0,
+    "turns": 22.15,
+    "checkpoints": 4.45,
+    "finished": 1.0,
+    "falls_hole": 0.0,
+    "falls_edge": 0.55,
+    "destroyed": 0.15,
+    "robots_lost": 0.7,
+    "wall_bumps": 2.8,
+    "damage_taken": 1.75,
+    "hp_left": 3.6,
+    "pushed": 6.5,
+    "repairs": 0.45,
+    "regens": 0.35,
+    "bonuses": 3.85,
+    "jumps": 0.85,
+    "conveyed": 5.8
+   },
+   "oracle": {
+    "games": 20,
+    "win_rate": 40.0,
+    "draw_rate": 5.0,
+    "loss_rate": 55.0,
+    "turns": 22.15,
+    "checkpoints": 3.7,
+    "finished": 0.55,
+    "falls_hole": 0.0,
+    "falls_edge": 0.25,
+    "destroyed": 0.35,
+    "robots_lost": 0.6,
+    "wall_bumps": 13.35,
+    "damage_taken": 2.0,
+    "hp_left": 3.75,
+    "pushed": 6.6,
+    "repairs": 0.25,
+    "regens": 0.15,
+    "bonuses": 2.3,
+    "jumps": 0.2,
+    "conveyed": 5.65
+   }
+  },
+  "full": {
+   "ai": {
+    "games": 20,
+    "win_rate": 50.0,
+    "draw_rate": 0.0,
+    "loss_rate": 50.0,
+    "turns": 31.5,
+    "checkpoints": 3.8,
+    "finished": 0.9,
+    "falls_hole": 0.1,
+    "falls_edge": 0.15,
+    "destroyed": 0.05,
+    "robots_lost": 0.3,
+    "wall_bumps": 5.55,
+    "damage_taken": 0.75,
+    "hp_left": 4.7,
+    "pushed": 2.45,
+    "repairs": 0.15,
+    "regens": 0.05,
+    "bonuses": 3.65,
+    "jumps": 0.65,
+    "conveyed": 6.55
+   },
+   "oracle": {
+    "games": 20,
+    "win_rate": 50.0,
+    "draw_rate": 0.0,
+    "loss_rate": 50.0,
+    "turns": 31.5,
+    "checkpoints": 3.05,
+    "finished": 0.55,
+    "falls_hole": 0.45,
+    "falls_edge": 0.6,
+    "destroyed": 0.2,
+    "robots_lost": 1.25,
+    "wall_bumps": 12.55,
+    "damage_taken": 1.1,
+    "hp_left": 2.05,
+    "pushed": 2.9,
+    "repairs": 0.05,
+    "regens": 0.15,
+    "bonuses": 1.65,
+    "jumps": 0.4,
+    "conveyed": 6.55
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+terrain,player,Games played,Win rate (%),Draw rate (%),Loss rate (%),Turns per game,Checkpoints reached / game,Robots that finished / game,Falls in a hole / game,Falls off the board / game,Destroyed (0 HP) / game,Robots lost / game,Wall collisions / game,Damage taken (HP lost) / game,HP left at the end / game,Times pushed / game,Repairs / game,Regenerations (+1 HP) / game,Bonuses picked / game,Jumps / game,Conveyor moves / game
+open,Perceptron,200,99.0,1.0,0.0,15.525,5.78,1.815,0.0,0.185,0.0,0.185,0.0,0.0,5.445,5.14,0.0,0.0,5.11,0.0,3.095
+open,Oracle,200,97.0,3.0,0.0,18.725,5.315,1.535,0.0,0.465,0.0,0.465,0.0,0.0,4.605,4.84,0.0,0.0,3.02,0.0,4.515
+holes,Perceptron,200,96.5,3.5,0.0,16.075,5.36,1.645,0.215,0.14,0.0,0.355,0.0,0.0,4.935,3.75,0.0,0.0,4.575,0.72,3.22
+holes,Oracle,200,90.0,10.0,0.0,18.485,4.62,1.22,0.335,0.445,0.0,0.78,0.0,0.0,3.66,3.775,0.0,0.0,2.745,0.6,4.385
+walls,Perceptron,200,100.0,0.0,0.0,23.16,5.8,1.85,0.0,0.14,0.01,0.15,2.985,1.08,5.305,4.085,0.395,0.285,5.53,1.26,5.565
+walls,Oracle,200,97.5,2.5,0.0,26.4,5.07,1.44,0.0,0.395,0.165,0.56,14.61,1.175,4.035,3.75,0.09,0.26,3.445,0.61,7.525
+full,Perceptron,200,95.0,5.0,0.0,40.575,5.235,1.645,0.095,0.225,0.015,0.335,7.805,0.62,4.815,2.395,0.075,0.31,5.18,1.42,7.78
+full,Oracle,200,84.5,15.5,0.0,28.365,4.075,1.09,0.38,0.51,0.02,0.91,15.06,0.365,3.195,1.71,0.04,0.135,2.855,0.71,8.515
